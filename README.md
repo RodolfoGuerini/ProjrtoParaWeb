@@ -1,5 +1,3 @@
-# ProjetoParaWeb
-
 # DevClub Refri
 
 Este projeto é uma página interativa feita com HTML, CSS e JavaScript. A ideia principal é apresentar diferentes sabores de refrigerante, com imagens, cores de fundo e botões de navegação para trocar entre os itens.
